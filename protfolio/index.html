@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Riham – Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammad Riham, a web and mobile developer based in Sri Lanka.">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#nav" data-bs-offset="120" tabindex="0">
+  <div id="progress"></div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Mohammad Riham<span>.</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><i
+          class="bi bi-list fs-1"></i></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+          <li class="nav-item ms-lg-3 my-2 my-lg-0"><button class="theme-btn" id="themeBtn" type="button"
+              aria-label="Switch to dark mode" aria-pressed="false"><i class="bi bi-moon-stars-fill"></i><i
+                class="bi bi-sun-fill"></i></button></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-main btn-sm" href="#contact">Hire me</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-main btn-sm"
+              href="C:\Users\User\Downloads\Resume (Mohammad Riham).pdf" target="_blank">View CV</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="orb a" data-speed="0.15"></div>
+    <div class="orb b" data-speed="-0.1"></div>
+    <div class="container">
+      <h1 id="name" aria-label="Riahm"></h1>
+      <p class="role"> I'm a full stack software engineer from <b>Sri Lanka</b>.<br>I build fast, clean websites, apps
+        and softwares that solves real world problems.</p>
+      <div class="cta mt-4 d-flex flex-wrap gap-3">
+        <a href="#projects" class="btn btn-main">See my work</a>
+        <a href="#contact" class="btn btn-line">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div id="marquee">
+      HTML<i>✦</i>CSS<i>✦</i>JavaScript<i>✦</i>PHP<i>✦</i>React
+      Native<i>✦</i>Java<i>✦</i>HTML<i>✦</i>CSS<i>✦</i>JavaScript<i>✦</i>PHP<i>✦</i>React Native<i>✦</i>Java<i>✦</i>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-reveal="left">
+          <div class="photo">
+            <!-- Replace with: <img src="your-photo.jpg" alt="Portrait of Mohammad Riham"> -->
+            M
+          </div>
+        </div>
+        <div class="col-lg-7" data-reveal="right">
+          <h2 class="sec-title">I turn ideas into working products.</h2>
+          <p class="lead-text">I'm Mohammad Riham, a software engineer with a strong interest in budilding softwares,
+            mobile applications and websites that solves real world problems .
+            My experience includes developing Java desktop applications, working with relational databases, and creating
+            responsive web interfaces.
+            I care about clean code, quick load times and pages that are easy to use.
+            I'm looking for opportunities to learn from experienced developers, contribute to a team, and keep improving
+            through meaningful projects</p>
+          <p class="lead-text">When I'm not coding, I'm learning something new to make the next project better than the
+            last.</p>
+          <div class="row mt-5 g-4">
+            <div class="col-4 stat"><b data-count="4" data-suffix="+">0</b><span>Projects built</span></div>
+            <div class="col-4 stat"><b data-count="4" data-suffix="+">0</b><span>Years learning</span></div>
+            <div class="col-4 stat"><b data-count="99.9" data-suffix="%">0</b><span>Effort every time</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:var(--card)">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5" data-reveal="up">
+          <h2 class="sec-title">What I work with</h2>
+          <p class="lead-text">A practical toolkit for building complete sites and apps, from the first layout to the
+            final deploy.</p>
+          <div class="chips mt-4">
+            <span>Responsive design</span><span>Git &amp; GitHub</span><span>SEO basics</span><span>REST
+              APIs</span><span>Design patterns</span><span>HTML?CSS/Java
+              Script</span><span>PHP</span><span>Java</span><span>React Native</span>
+            <span>MySQL</span><span>NoSQL</span><span>PostgreSQL</span><span>Firebase</span><span>IntelliJ IDEA</span>
+            <span>Apache NetBeans</span><span>Android Studio</span><span>Visual Studio Code</span>
+          </div>
+        </div>
+        <div class="col-lg-7" data-reveal="up">
+          <div class="skill">
+            <div class="top"><span>HTML &amp; CSS</span><span>90%</span></div>
+            <div class="bar"><i data-w="90"></i></div>
+          </div>
+          <div class="skill">
+            <div class="top"><span>JavaScript</span><span>80%</span></div>
+            <div class="bar"><i data-w="80"></i></div>
+          </div>
+          <div class="skill">
+            <div class="top"><span>PHP</span><span>88%</span></div>
+            <div class="bar"><i data-w="88"></i></div>
+          </div>
+          <div class="skill">
+            <div class="top"><span>React Native</span><span>70%</span></div>
+            <div class="bar"><i data-w="70"></i></div>
+          </div>
+          <div class="skill">
+            <div class="top"><span>Java (OOP)</span><span>90%</span></div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="mb-5" data-reveal="up">
+        <h2 class="sec-title">Selected projects</h2>
+        <p class="lead-text">Three things I've built. Swap in your own titles, links and screenshots.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-reveal="up">
+          <article class="project">
+            <div class="thumb-wrap">
+              <div class="thumb" style="background:linear-gradient(135deg,#C25B2A,#8c3a14)"><i
+                  class="bi bi-bag-heart"></i></div>
+            </div>
+            <div class="body">
+              <div class="mb-2"><span class="tag">HTML/CSS/JavaScript/PHP</span><span class="tag">E-commerce
+                  website</span></div>
+              <h3>E-Shopping</h3>
+              <p>An E-commerce website to buy and sell products online.</p>
+              <a href="#" class="fw-semibold text-decoration-none">View project <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal="up" style="transition-delay:.12s">
+          <article class="project">
+            <div class="thumb-wrap">
+              <div class="thumb" style="background:linear-gradient(135deg,#2745E8,#101f7a)"><i
+                  class="bi bi-egg-fried"></i></div>
+            </div>
+            <div class="body">
+              <div class="mb-2"><span class="tag">JAVA</span><span class="tag">Apache netbeans</span><span
+                  class="tag">JS</span></div>
+              <h3>POS System</h3>
+              <p>A point-of-sale system for managing inventory and processing transactions in a retail environment.</p>
+              <a href="#" class="fw-semibold text-decoration-none">View project <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal="up" style="transition-delay:.24s">
+          <article class="project">
+            <div class="thumb-wrap">
+              <div class="thumb" style="background:linear-gradient(135deg,#10201C,#2f5a4f)"><i
+                  class="bi bi-buildings"></i></div>
+            </div>
+            <div class="body">
+              <div class="mb-2"><span class="tag">Java</span><span class="tag">Design patterns</span></div>
+              <h3>SmartCity360</h3>
+              <p>A Java system that applies classic object-oriented design patterns to model city services.</p>
+              <a href="#" class="fw-semibold text-decoration-none">View project <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" style="background:var(--card)">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5" data-reveal="up">
+          <h2 class="sec-title">My journey</h2>
+          <p class="lead-text">How I got from first lines of code to building for clients.</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="timeline">
+            <div class="tl-item" data-reveal="right"><small>Now</small>
+              <h3>Freelance developer</h3>
+              <p class="text-secondary mb-0">Building websites and apps, and growing online income through independent
+                projects.</p>
+            </div>
+            <div class="tl-item" data-reveal="right"><small>Earlier</small>
+              <h3>Software studies</h3>
+              <p class="text-secondary mb-0">Learning object-oriented design, mobile development and web fundamentals
+                through coursework and projects.</p>
+            </div>
+            <div class="tl-item" data-reveal="right"><small>The start</small>
+              <h3>First website</h3>
+              <p class="text-secondary mb-0">Hand-coded my first pages and fell in love with making things for the web.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" style="margin-top:0">
+    <div class="container text-center" data-reveal="zoom">
+      <h2>Have an opportunity?<br>Let's connect.</h2>
+      <p class="mb-4 opacity-75">I'm interested in software engineering internships, collaborative projects, and
+        opportunities to learn and contribute</p>
+      <a class="mail" href="mailto:you@example.com">mhmdrihamrm0885@gmail.com</a>
+      <div class="social mt-5">
+        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container d-flex justify-content-between flex-wrap gap-2"><span>© <span id="yr"></span> Mohammed Riahm.
+        All rights reserved.</span><a href="#home" class="text-decoration-none" style="color:#9db0a9">Back to top <i
+          class="bi bi-arrow-up"></i></a></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
